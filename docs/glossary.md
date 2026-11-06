@@ -100,7 +100,7 @@ log₂ n = ln n / ln 2       ≈ 1,44 · ln n
 
 Опорный пример — скользящее окно: внутри `for` стоит `while`, но левая граница движется только вперёд и за всё время работы проходит строку один раз. Всего не больше `2n` сдвигов, значит `O(n)`, несмотря на вложенность.
 
-Где у нас: [`Pattern_SlidingWindow.md`](problems/block04_sliding_window/Pattern_SlidingWindow.md), раздел «Почему обе границы вместе дают `O(n)`».
+Где у нас: [`Pattern_SlidingWindow.md`](problems/block04_sliding_window/Pattern_SlidingWindow.md), раздел «Почему обе границы вместе дают `O(n)`». [`SummaryRanges.md`](problems/block01_arrays_twopointers/SummaryRanges.md), раздел «Почему вложенный цикл не даёт `O(n²)`» — тот же счёт для двух индексов, где начало диапазона прыгает за его конец.
 
 ## Фолбэк
 
