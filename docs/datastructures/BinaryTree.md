@@ -125,7 +125,7 @@ public class TreeNode {
 дерево: метод, принимающий `TreeNode root`, обязан быть готов к `root == null`.
 
 В условиях задач дерево задают массивом по уровням: `[3, 9, 20, null, null, 15, 7]`. Как читать такую запись и почему к
-ней нельзя применять формулы `2i + 1` — в [`TreeNotation.md`](../problems/block06_trees_graphs/TreeNotation.md). В
+ней нельзя применять формулы `2i + 1` — в [`TreeNotation.md`](../problems/block06_trees/TreeNotation.md). В
 проекте запись собирает `TreeNode.fromLevelOrder`, обратно переводит `TreeNode.toLevelOrder`.
 
 ## Обходы
@@ -220,7 +220,7 @@ static void postOrder(TreeNode node, List<Integer> traversalOrder) {
 появиться второму пути к узлу — и накопитель честно записал его второй раз. Если же лишнее ребро направить вверх, к
 предку (например `4.left = 2`), рекурсия не остановится вовсе: `2 → 4 → 2 → 4 …` до `StackOverflowError`. Вот тогда и
 появляется `visited` в графовом смысле — множество, в которое заглядывают перед заходом; это тема обходов графов, см. [
-`Pattern_GraphTraversal.md`](../problems/block06_trees_graphs/Pattern_GraphTraversal.md).
+`Pattern_TreeTraversal.md`](../problems/block06_trees/Pattern_TreeTraversal.md).
 
 ### Обход в ширину (BFS): по уровням
 
@@ -294,11 +294,11 @@ level-order : [1, 2, 3, 4, 5, 6, 7]
 
 ## Где это в проекте
 
-- [`MaxDepthBinaryTree.md`](../problems/block06_trees_graphs/MaxDepthBinaryTree.md) — обход в глубину в обратном
+- [`MaxDepthBinaryTree.md`](../problems/block06_trees/MaxDepthBinaryTree.md) — обход в глубину в обратном
   порядке: высота считается снизу вверх.
-- [`TreeNotation.md`](../problems/block06_trees_graphs/TreeNotation.md) — запись по уровням; `fromLevelOrder` и
+- [`TreeNotation.md`](../problems/block06_trees/TreeNotation.md) — запись по уровням; `fromLevelOrder` и
   `toLevelOrder` в `TreeNode` — обход в ширину.
-- [`LevelOrderTraversal.md`](../problems/block06_trees_graphs/LevelOrderTraversal.md) — обход в ширину как задача: тот
+- [`LevelOrderTraversal.md`](../problems/block06_trees/LevelOrderTraversal.md) — обход в ширину как задача: тот
   же цикл с очередью плюс граница уровня через размер очереди.
 - `src/demo/TreeTraversals.java` — четыре обхода на одном дереве с проверками.
 
@@ -367,7 +367,7 @@ n, второе 1; у законченного дерева наоборот, lo
 - [`BinarySearchTree.md`](BinarySearchTree.md) — двоичное дерево поиска: правило порядка, сбалансированность
 - [`Queue.md`](Queue.md) — очередь, на которой держится обход в ширину
 - [`Stack.md`](Stack.md) — стек, рекурсия и явный стек
-- [`TreeNotation.md`](../problems/block06_trees_graphs/TreeNotation.md) — как дерево записано в условии задачи
-- [`Pattern_GraphTraversal.md`](../problems/block06_trees_graphs/Pattern_GraphTraversal.md) — обзор блока 6: какой обход
+- [`TreeNotation.md`](../problems/block06_trees/TreeNotation.md) — как дерево записано в условии задачи
+- [`Pattern_TreeTraversal.md`](../problems/block06_trees/Pattern_TreeTraversal.md) — обзор блока 6: какой обход
   для какой задачи
 - [`glossary.md`](../glossary.md) — поддерево; прямой, симметричный и обратный порядок обхода

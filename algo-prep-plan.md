@@ -22,9 +22,24 @@ Java Senior · рынок РФ/СНГ · референс — Т-Банк (бы�
 | 3 | Хеш-таблицы | two sum, частоты, дубликаты, первый уникальный | HashMap за один проход |
 | 4 | Скользящее окно | подстрока без повторов, max-сумма окна | окно с двумя границами |
 | 5 | Бинарный поиск | поиск в отсортированном, граница | деление пополам, O(log n) |
-| 6 | Деревья и базовые графы | обход DFS/BFS, глубина, симметрия | рекурсия / очередь |
+| 6 | Деревья | обход DFS/BFS, глубина, симметрия | рекурсия / очередь |
 
 Блоки 1–3 закрывают большинство задач уровня скрининга. Блоки 4–6 добавляют то, что отличает Senior.
+
+## Блоки 7–12: темы из чек-листа скрининга
+
+Добавлены 06.11.2026 по решению Lela: это пункты блока «Алгоритмы» из плана подготовки к скринингам в репозитории interview-prep, которых в ядре не было. Там они уже решены сводкой в `algorithms/13-screening-algorithms.md`; здесь каждая задача проходит обычный цикл проекта. Ограничитель частоты запросов (rate limiter) сюда не переносится: это инженерная задача, она разобрана в redis-patterns-lab.
+
+| № | Блок | Что закрывает | Ключевой приём |
+|---|------|---------------|----------------|
+| 7 | Графы | острова на сетке, кратчайший путь | обход из блока 6 плюс множество посещённых узлов |
+| 8 | Связные списки | разворот списка | несколько указателей на узлы |
+| 9 | Интервалы | слияние отрезков | сортировка по началу и один проход |
+| 10 | Куча | k наибольших, k самых частых | куча размера k с минимумом в корне |
+| 11 | Динамическое программирование | лестница, размен монет, максимальная сумма подмассива | ответ из ответов на меньшие подзадачи |
+| 12 | Проектирование структур | LRU-кэш | хеш-таблица плюс двусвязный список |
+
+Задачи: блок 7 — [Number of Islands (200)](https://leetcode.com/problems/number-of-islands/), [Shortest Path in Binary Matrix (1091)](https://leetcode.com/problems/shortest-path-in-binary-matrix/); блок 8 — [Reverse Linked List (206)](https://leetcode.com/problems/reverse-linked-list/); блок 9 — [Merge Intervals (56)](https://leetcode.com/problems/merge-intervals/); блок 10 — [Kth Largest Element in an Array (215)](https://leetcode.com/problems/kth-largest-element-in-an-array/), [Top K Frequent Words (692)](https://leetcode.com/problems/top-k-frequent-words/); блок 11 — [Climbing Stairs (70)](https://leetcode.com/problems/climbing-stairs/), [Coin Change (322)](https://leetcode.com/problems/coin-change/), [Maximum Subarray (53)](https://leetcode.com/problems/maximum-subarray/); блок 12 — [LRU Cache (146)](https://leetcode.com/problems/lru-cache/). В блок 1 добавляется [Summary Ranges (228)](https://leetcode.com/problems/summary-ranges/): начало диапазона и бегущий индекс — однонаправленное движение двух указателей.
 
 ---
 

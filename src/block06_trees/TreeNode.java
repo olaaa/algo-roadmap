@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 import org.jetbrains.annotations.Nullable;
 
@@ -19,7 +19,7 @@ import java.util.Queue;
  * <p>
  * Статические методы ниже — вспомогательные для тестов, в решениях задач
  * не используются. Запись дерева по уровням разобрана в
- * {@code docs/problems/block06_trees_graphs/TreeNotation.md}.
+ * {@code docs/problems/block06_trees/TreeNotation.md}.
  */
 public class TreeNode {
 

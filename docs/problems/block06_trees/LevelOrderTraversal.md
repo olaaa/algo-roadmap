@@ -2,7 +2,7 @@
 
 *Обход двоичного дерева по уровням*
 
-**Сложность:** Medium · **Паттерн:** обход в ширину с очередью · **Класс:** `block06_trees_graphs.LevelOrderTraversal`
+**Сложность:** Medium · **Паттерн:** обход в ширину с очередью · **Класс:** `block06_trees.LevelOrderTraversal`
 
 ## Условие
 
@@ -204,7 +204,7 @@ public static List<List<Integer>> levelOrder(TreeNode root) {
 
 ## См. также
 
-- Визуализация: [`docs/visualizations/block06_trees_graphs/LevelOrderTraversal.html`](../../visualizations/block06_trees_graphs/LevelOrderTraversal.html)
+- Визуализация: [`docs/visualizations/block06_trees/LevelOrderTraversal.html`](../../visualizations/block06_trees/LevelOrderTraversal.html)
 - [`docs/datastructures/BinaryTree.md`](../../datastructures/BinaryTree.md) — обход в ширину, память `O(w)` против `O(h)`
 - [`docs/datastructures/Queue.md`](../../datastructures/Queue.md) — очередь, `ArrayDeque`, роль FIFO в обходе в ширину
 - [`TreeNotation.md`](TreeNotation.md) — `fromLevelOrder` и `toLevelOrder`: тот же обход, но в плоскую запись

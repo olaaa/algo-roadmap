@@ -2,7 +2,7 @@
 
 *Симметричное дерево*
 
-**Сложность:** Easy · **Паттерн:** обход в глубину рекурсией, по двум узлам сразу · **Класс:** `block06_trees_graphs.SymmetricTree`
+**Сложность:** Easy · **Паттерн:** обход в глубину рекурсией, по двум узлам сразу · **Класс:** `block06_trees.SymmetricTree`
 
 ## Условие
 
@@ -362,7 +362,7 @@ private static boolean anySubtreeMissing(TreeNode leftSubtree, TreeNode rightSub
 
 ## См. также
 
-- Визуализация: [`docs/visualizations/block06_trees_graphs/SymmetricTree.html`](../../visualizations/block06_trees_graphs/SymmetricTree.html)
+- Визуализация: [`docs/visualizations/block06_trees/SymmetricTree.html`](../../visualizations/block06_trees/SymmetricTree.html)
 - [`MaxDepthBinaryTree.md`](MaxDepthBinaryTree.md) — рекурсия по одному узлу, для сравнения с рекурсией по паре
 - [`docs/datastructures/BinaryTree.md`](../../datastructures/BinaryTree.md) — термины, обходы в глубину и в ширину
 - [`TreeNotation.md`](TreeNotation.md) — как дерево записано в условии задачи

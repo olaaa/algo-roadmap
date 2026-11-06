@@ -248,7 +248,7 @@ public class TreeNode {
 
 ## Где это в коде проекта
 
-`TreeNode.fromLevelOrder` в пакете `block06_trees_graphs` собирает дерево ровно по правилам выше. Нужен он только тестам: примеры из условия задаются в том же виде, в каком написаны на LeetCode, и не приходится строить дерево вручную через конструкторы.
+`TreeNode.fromLevelOrder` в пакете `block06_trees` собирает дерево ровно по правилам выше. Нужен он только тестам: примеры из условия задаются в том же виде, в каком написаны на LeetCode, и не приходится строить дерево вручную через конструкторы.
 
 Запись, в которой значения остались, а выдавать их некому (`[1, null, null, 5]`: после двух `null` список ожидающих пуст, а пятёрка ещё не прочитана), метод считает ошибкой и бросает `NoSuchElementException`. На LeetCode такие записи не встречаются.
 
@@ -583,11 +583,11 @@ public static List<Integer> toLevelOrder(TreeNode root) {
 
 ## Посмотреть в движении
 
-[`docs/visualizations/block06_trees_graphs/TreeNotation.html`](../../visualizations/block06_trees_graphs/TreeNotation.html) — пошаговый разбор записи: массив с подсветкой читаемой ячейки, список ожидающих и дерево, которое растёт на каждом шаге. Там же панель с кодом `fromLevelOrder` и подсветкой текущей строки.
+[`docs/visualizations/block06_trees/TreeNotation.html`](../../visualizations/block06_trees/TreeNotation.html) — пошаговый разбор записи: массив с подсветкой читаемой ячейки, список ожидающих и дерево, которое растёт на каждом шаге. Там же панель с кодом `fromLevelOrder` и подсветкой текущей строки.
 
 ## См. также
 
 - [`MaxDepthBinaryTree.md`](MaxDepthBinaryTree.md) — первая задача блока, где эта запись встречается
 - [`LevelOrderTraversal.md`](LevelOrderTraversal.md) — задача 102: та же очередь, но снимается целый уровень за итерацию
-- [`Pattern_GraphTraversal.md`](Pattern_GraphTraversal.md) — обзор блока: обходы в глубину и в ширину, какой когда
+- [`Pattern_TreeTraversal.md`](Pattern_TreeTraversal.md) — обзор блока: обходы в глубину и в ширину, какой когда
 - [`docs/datastructures/Queue.md`](../../datastructures/Queue.md) — очередь, на которой держится и разбор записи, и сам обход в ширину

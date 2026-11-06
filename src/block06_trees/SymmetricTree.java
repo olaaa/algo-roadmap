@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 /**
  * LeetCode 101 — Symmetric Tree (Easy). Обход в глубину рекурсией, но сразу
@@ -10,7 +10,7 @@ package block06_trees_graphs;
  * поддерево первого зеркально правому поддереву второго и наоборот.
  * Время O(n), память O(h), где h — высота дерева.
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/SymmetricTree.md">SymmetricTree.md</a>
+ * @see <a href="../../docs/problems/block06_trees/SymmetricTree.md">SymmetricTree.md</a>
  */
 public class SymmetricTree {
 

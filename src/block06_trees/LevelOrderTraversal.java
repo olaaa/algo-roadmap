@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -13,7 +13,7 @@ import java.util.Queue;
  * надо снять, прежде чем в очереди останутся только их потомки.
  * Время O(n), память O(w), где w — наибольшее число узлов на одном уровне.
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/LevelOrderTraversal.md">LevelOrderTraversal.md</a>
+ * @see <a href="../../docs/problems/block06_trees/LevelOrderTraversal.md">LevelOrderTraversal.md</a>
  */
 public class LevelOrderTraversal {
 

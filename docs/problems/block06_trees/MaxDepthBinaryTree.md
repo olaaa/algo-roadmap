@@ -2,7 +2,7 @@
 
 *Максимальная глубина двоичного дерева*
 
-**Сложность:** Easy · **Паттерн:** обход в глубину рекурсией · **Класс:** `block06_trees_graphs.MaxDepthBinaryTree`
+**Сложность:** Easy · **Паттерн:** обход в глубину рекурсией · **Класс:** `block06_trees.MaxDepthBinaryTree`
 
 ## Условие
 
@@ -309,7 +309,7 @@ public static int maxDepth(TreeNode root) {
 
 ## См. также
 
-- Визуализация: [`docs/visualizations/block06_trees_graphs/MaxDepthBinaryTree.html`](../../visualizations/block06_trees_graphs/MaxDepthBinaryTree.html)
+- Визуализация: [`docs/visualizations/block06_trees/MaxDepthBinaryTree.html`](../../visualizations/block06_trees/MaxDepthBinaryTree.html)
 - Характеристики решения: [`docs/algorithm-properties.md`](../../algorithm-properties.md)
 - Структуры данных: [`docs/datastructures/Stack.md`](../../datastructures/Stack.md) — связка «рекурсия ↔ явный стек»
 - LeetCode: <https://leetcode.com/problems/maximum-depth-of-binary-tree/>

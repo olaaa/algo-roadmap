@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 import java.util.*;
 import java.util.function.BooleanSupplier;
@@ -15,7 +15,7 @@ import java.util.function.BooleanSupplier;
  * Предшественник такого же рода — {@code SearchInsertPositionPractice}
  * из блока 5.
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/TreeNotation.md">TreeNotation.md</a>
+ * @see <a href="../../docs/problems/block06_trees/TreeNotation.md">TreeNotation.md</a>
  */
 public class TreeNotationPractice {
 

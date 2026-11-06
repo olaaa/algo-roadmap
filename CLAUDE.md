@@ -668,7 +668,7 @@ WeasyPrint и BeautifulSoup, на Windows их нет. Шрифты DejaVu, ки
 - `docs/pdf/<та же папка, что у исходного .md>/<Имя>.pdf` в репозитории:
   разбор задачи — `docs/pdf/blockNN_<тема>/`, справочник по структуре данных —
   `docs/pdf/datastructures/`. Имя файла совпадает с именем главного `.md`
-  (`docs/pdf/block06_trees_graphs/TreeNotation.pdf`,
+  (`docs/pdf/block06_trees/TreeNotation.pdf`,
   `docs/pdf/datastructures/PriorityQueue.pdf`). Отсюда PDF виден на GitHub
   и открывается с любого устройства;
 - `C:\Users\Ola\Downloads\PDF4 natural reader\<Имя>.pdf` — рабочая копия,
@@ -835,8 +835,8 @@ java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -cp out\claudecheck block
 обязательны, см. грабли ниже):
 ```
 $ann = 'C:\Users\Ola\.m2\repository\org\jetbrains\annotations\26.0.2\annotations-26.0.2.jar'
-javac -encoding UTF-8 -cp $ann -d out\claudecheck src\block06_trees_graphs\*.java
-java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -cp "out\claudecheck;$ann" block06_trees_graphs.TreeNotationPractice
+javac -encoding UTF-8 -cp $ann -d out\claudecheck src\block06_trees\*.java
+java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -cp "out\claudecheck;$ann" block06_trees.TreeNotationPractice
 ```
 Команда с `$ann` не проходит через `powershell -Command "..."` одной строкой:
 переменная теряется на уровне обёртки. Запускать в постоянной оболочке

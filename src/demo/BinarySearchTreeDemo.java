@@ -1,6 +1,6 @@
 package demo;
 
-import block06_trees_graphs.TreeNode;
+import block06_trees.TreeNode;
 
 import java.util.ArrayList;
 import java.util.Arrays;

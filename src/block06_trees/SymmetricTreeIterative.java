@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
@@ -12,7 +12,7 @@ import java.util.Deque;
  * кладутся две пары её потомков: внешняя и внутренняя — те же, что рекурсия
  * передавала в два вызова {@code isMirror}. Время O(n), память O(h).
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/SymmetricTree.md">SymmetricTree.md</a>
+ * @see <a href="../../docs/problems/block06_trees/SymmetricTree.md">SymmetricTree.md</a>
  */
 public class SymmetricTreeIterative {
 

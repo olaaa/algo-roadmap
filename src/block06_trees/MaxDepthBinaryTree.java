@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 /**
  * LeetCode 104 — Maximum Depth of Binary Tree (Easy). Обход в глубину
@@ -9,7 +9,7 @@ package block06_trees_graphs;
  * из двух его поддеревьев.
  * Время O(n), память O(h), где h — высота дерева.
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/MaxDepthBinaryTree.md">MaxDepthBinaryTree.md</a>
+ * @see <a href="../../docs/problems/block06_trees/MaxDepthBinaryTree.md">MaxDepthBinaryTree.md</a>
  */
 public class MaxDepthBinaryTree {
 

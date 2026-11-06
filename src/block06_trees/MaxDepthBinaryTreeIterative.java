@@ -1,4 +1,4 @@
-package block06_trees_graphs;
+package block06_trees;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
@@ -14,7 +14,7 @@ import java.util.Deque;
  * одновременно лежит не больше h + 1 записей — по одному отложенному правому
  * потомку на каждый уровень текущего пути от корня.
  *
- * @see <a href="../../docs/problems/block06_trees_graphs/MaxDepthBinaryTree.md">MaxDepthBinaryTree.md</a>
+ * @see <a href="../../docs/problems/block06_trees/MaxDepthBinaryTree.md">MaxDepthBinaryTree.md</a>
  */
 public class MaxDepthBinaryTreeIterative {
 
