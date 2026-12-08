@@ -57,6 +57,16 @@ public class TriePractice {
             return foundWords;
         }
 
+        /**
+         * Обход в глубину (DFS) в прямом порядке: сначала текущий узел, потом дети.
+         * Два параметра кроме узла — общий шаблон рекурсивного сбора результата:
+         *
+         * @param currentNode узел, который обрабатывается сейчас
+         * @param prefixSoFar состояние пути (рабочее название, устоявшегося термина нет):
+         *                    буквы от корня до currentNode; ребёнок получает его плюс свою букву
+         * @param foundWords  накопитель результата (accumulator): один список на все вызовы,
+         *                    заводится снаружи, каждый вызов дописывает в него найденные слова
+         */
         private void wordsWithPrefixInner(Node currentNode, String prefixSoFar, List<String> foundWords) {
             if (currentNode.endOfWord) {
                 foundWords.add(prefixSoFar);
