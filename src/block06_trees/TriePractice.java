@@ -47,8 +47,28 @@ public class TriePractice {
          * Пример: в дереве car, card, care, dog для префикса "ca" ответ — car, card, care.
          */
         List<String> wordsWithPrefix(String prefix) {
-            // TODO: реализовать
-            return new ArrayList<>();
+            Node last = walk(prefix);
+            if (last == null) {
+                return List.of();
+            }
+
+            List<String> foundWords = new ArrayList<>();
+            wordsWithPrefixInner(last, prefix, foundWords);
+            return foundWords;
+        }
+
+        private void wordsWithPrefixInner(Node currentNode, String prefixSoFar, List<String> foundWords) {
+            if (currentNode.endOfWord) {
+                foundWords.add(prefixSoFar);
+            }
+
+            for (Map.Entry<Character, Node> entry : currentNode.children.entrySet()) {
+                Character letter = entry.getKey();
+                Node childNode = entry.getValue();
+                String childPrefix = prefixSoFar + letter;
+
+                wordsWithPrefixInner(childNode, childPrefix, foundWords);
+            }
         }
 
         /* Спуск по буквам от корня; null — такого пути в дереве нет */
