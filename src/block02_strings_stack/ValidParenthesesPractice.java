@@ -20,7 +20,7 @@ import java.util.Map;
  */
 public class ValidParenthesesPractice {
     // Immutable map
-    static final Map<Character, Character> CLOSE_TO_OPEN_BRACKET = Map.of(
+    private static final Map<Character, Character> CLOSE_TO_OPEN_BRACKET = Map.of(
             ')', '(', ']', '[', '}', '{'
     );
 
