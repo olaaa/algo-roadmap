@@ -20,28 +20,28 @@ import java.util.Map;
  */
 public class ValidParenthesesPractice {
     // Immutable map
-    static final Map<Character, Character> CLOSE_TO_OPEN_PARENTHESES = Map.of(
+    static final Map<Character, Character> CLOSE_TO_OPEN_BRACKET = Map.of(
             ')', '(', ']', '[', '}', '{'
     );
 
     public static boolean isValid(String text) {
-        Deque<Character> openParenthesisStack = new ArrayDeque<>();
+        Deque<Character> openBracketStack = new ArrayDeque<>();
         for (int i = 0; i < text.length(); i++) {
-            char currParenthesis = text.charAt(i);
+            char currBracket = text.charAt(i);
 //            текущая -- закрывающая
-            if (CLOSE_TO_OPEN_PARENTHESES.containsKey(currParenthesis)) {
-                Character pairedOpen = CLOSE_TO_OPEN_PARENTHESES.get(currParenthesis);
-                if (pairedOpen.equals(openParenthesisStack.peek())) { // peek() можешь вернуть null
-                    openParenthesisStack.pop();
+            if (CLOSE_TO_OPEN_BRACKET.containsKey(currBracket)) {
+                Character pairedOpen = CLOSE_TO_OPEN_BRACKET.get(currBracket);
+                if (pairedOpen.equals(openBracketStack.peek())) { // peek() можешь вернуть null
+                    openBracketStack.pop();
                 } else {
                     return false;
                 }
             } else {             // открывающую кладём
-                openParenthesisStack.push(currParenthesis);
+                openBracketStack.push(currBracket);
             }
         }
 
-        return openParenthesisStack.isEmpty();
+        return openBracketStack.isEmpty();
     }
 
     public static void main(String[] args) {
