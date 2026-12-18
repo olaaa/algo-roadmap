@@ -1,5 +1,10 @@
 package block04_sliding_window;
 
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+
 /**
  * Тренировка: длина самой длинной подстроки без повторяющихся символов.
  * Скользящее окно переменной ширины, тот же приём, что в
@@ -15,8 +20,21 @@ package block04_sliding_window;
 public class LongestSubstringNoRepeatPractice {
 
     public static int lengthOfLongestSubstring(String text) {
-        /* Реализовать. Заглушка, чтобы класс компилировался. */
-        return -1;
+        Set<Character> symbolsInWindow = new HashSet<>();
+        int maxWindowLength = 0;
+        int leftPointer = 0;
+        for (int rightPointer = 0; rightPointer < text.length(); rightPointer++) {
+            while (symbolsInWindow.contains(text.charAt(rightPointer))) {
+                symbolsInWindow.remove(text.charAt(leftPointer));
+                leftPointer++;
+            }
+
+            symbolsInWindow.add(text.charAt(rightPointer));
+            int windowLength = rightPointer - leftPointer + 1;
+            maxWindowLength = Math.max(maxWindowLength, windowLength);
+       }
+
+        return maxWindowLength;
     }
 
     public static void main(String[] args) {
