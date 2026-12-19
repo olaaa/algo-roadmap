@@ -25,29 +25,24 @@ import java.util.List;
 public class MergeIntervalsPractice {
 
     public static int[][] merge(int[][] intervals) {
-        if (intervals.length < 2) {
-            return intervals;
-        }
-
         // сортировкой добиваемся того, чтобы стало a <= c
         Arrays.sort(intervals, Comparator.comparingInt(interval -> interval[0]));
         List<int[]> result = new ArrayList<>();
-//        первый шаг, берем два первых интервала
         result.add(intervals[0]);
         for (int i = 1; i < intervals.length; i++) {
-            inner(result.getLast(), intervals[i], result);
+            mergeWithLast(result.getLast(), intervals[i], result);
         }
 
         return result.toArray(new int[0][]);
     }
 
-    private static void inner(int[] ab, int[] cd, List<int[]> result) {
+    private static void mergeWithLast(int[] ab, int[] cd, List<int[]> result) {
         int a = ab[0];
         int c = cd[0];
         int b = ab[1];
 
 //  "c" находится между a и b
-        boolean isOverlapping = a <= c && c <= b;
+        boolean isOverlapping = c <= b;
         if (isOverlapping) {
             int d = cd[1];
             result.set(result.size() - 1, new int[]{a, Math.max(b, d)});
