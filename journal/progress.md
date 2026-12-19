@@ -1862,3 +1862,7 @@
   единственную ссылку — сначала сохрани, куда она вела» (примеры `ReverseArray`,
   `ReverseLinkedList`) и два примера к приёму 9. В `glossary.md`, статья
   «Амортизационный анализ», добавлена ссылка на `SummaryRanges.md`.
+- 19.12 Lela разобрала Reverse Linked List (206) в чате и написала сама итеративный
+  вариант в `ReverseLinkedListPractice` (8/8 PASS). Блок 8 в `todo.md` отмечен `[x]` с её
+  слов. Там же `ValidParenthesesPractice` (блок 2, 11/11 PASS), её решение с картой
+  «закрывающая скобка → открывающая».
