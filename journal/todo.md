@@ -133,7 +133,7 @@ markdown · [к] текст вычищен, Lela разбирает код в ID
 
 - [>] 06.11 Блок 1. Summary Ranges (228)
 - [ ] Блок 7. Графы: Pattern_Graphs.md, Number of Islands (200), Shortest Path in Binary Matrix (1091)
-- [>] 06.11 Блок 8. Связные списки: Pattern_LinkedList.md, Reverse Linked List (206)
+- [x] 19.12 Блок 8. Связные списки: Pattern_LinkedList.md, Reverse Linked List (206)
 - [ ] Блок 9. Интервалы: Pattern_Intervals.md, Merge Intervals (56)
 - [ ] Блок 10. Куча: Pattern_Heap.md, Kth Largest Element in an Array (215), Top K Frequent Words (692)
 - [ ] Блок 11. Динамическое программирование: Pattern_DynamicProgramming.md, Climbing Stairs (70), Coin Change (322), Maximum Subarray (53)
