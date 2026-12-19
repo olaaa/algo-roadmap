@@ -16,7 +16,18 @@ import java.util.List;
 public class ReverseLinkedListPractice {
 
     public static ListNode reverseList(ListNode head) {
-        return head;
+        ListNode next = head;
+        ListNode current = null;
+        ListNode previous = null;
+
+        while (next != null) {
+            current = next;
+            next = current.next;
+            current.next = previous;
+            previous = current;
+        }
+
+        return current;
     }
 
     public static void main(String[] args) {
